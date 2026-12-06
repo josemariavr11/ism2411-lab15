@@ -157,3 +157,41 @@ print(f"Region with highest average order value: "
 
 # Each exercise is separated by a section comment
 # explaining the business question being answered.
+
+# ==========================================
+# Exercise 6 - Findings
+# ==========================================
+
+# South had the most orders with 1,465 orders.
+# North had the highest average order value at $454.00.
+
+
+# ==========================================
+# Self-Assessment
+# ==========================================
+
+# Question 1:
+# I think all four charts are easy to understand because
+# they have descriptive titles and clearly labeled axes.
+# However, adding values above the bars and highlighting
+# the peak month could help readers identify the main
+# findings even faster.
+
+# Question 2:
+# South generated $605,454.95 in total revenue, which
+# was 28.61% above the average regional revenue.
+#
+# December had the highest monthly revenue, which was
+# 26.48% above the monthly average.
+#
+# The mean order size was $409.32, while the median was
+# $144.99. The distribution is right-skewed, meaning
+# that large orders increase the mean and make the
+# median more representative of a typical order.
+
+# Question 3:
+# The most challenging part was choosing the appropriate
+# chart for each business question and interpreting the
+# results. This lab helped me understand how to turn
+# raw data into useful business insights and communicate
+# findings through charts and numerical evidence.
